@@ -76,6 +76,15 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## 📸 Dashboard Screenshots
+
+![Financial Dashboard](screenshots/dashboard.png)
+
+![Expense Distribution](screenshots/expense_chart.png)
+
+![Income vs Expense](screenshots/income_expense.png)
+
+
 ## 👩‍💻 Author
 
 **Megamithra**
