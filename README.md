@@ -78,12 +78,14 @@ streamlit run app.py
 
 ## 📸 Dashboard Screenshots
 
-![Financial Dashboard](screenshots/dashboard.png)
+### Financial Dashboard
+![Financial Dashboard](dashboard.png)
 
-![Expense Distribution](screenshots/expense_chart.png)
+### Expense Distribution
+![Expense Distribution](expense_chart.png)
 
-![Income vs Expense](screenshots/income_expense.png)
-
+### Income vs Expense
+![Income vs Expense](income_expense.png)
 
 ## 👩‍💻 Author
 
